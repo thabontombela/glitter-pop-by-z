@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glitter Pop by Z | Custom Beauty Bags & Glam Pouches</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Spoil yourself or someone special with gorgeous Glitter Pop Beauty Bags. Pretty, fun, and perfect for girls who love all things glam! Order via WhatsApp.">
+  <meta name="keywords" content="beauty bags, cosmetic pouches, glitter makeup bags, girls pamper gifts, custom letter patches, Glitter Pop by Z">
+  <meta name="author" content="Glitter Pop by Z">
+  
+  <!-- Favicon placeholder or styling -->
+  <link rel="icon" type="image/png" href="assets/images/pink_beauty_bag.png">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome for Icons (loaded asynchronously) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- Background Sparkles Container -->
+  <div class="sparkle-container" id="sparkle-container"></div>
+
+  <!-- Header & Navigation -->
+  <header class="glass-panel" id="main-header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="glitter-text">GLITTER POP BY Z</span>
+        <i class="fa-solid fa-sparkles logo-sparkle">✨</i>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#customize">Customizer</a></li>
+          <li><a href="#products">Our Collection</a></li>
+          <li><a href="#how-to-order">How to Order</a></li>
+          <li><a href="https://wa.me/27723169685" target="_blank" class="nav-cta"><i class="fa-brands fa-whatsapp"></i> Chat Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <span class="badge">Available Now!</span>
+      <h1>Where Beauty <br><span class="glitter-text">Meets Sparkle!</span></h1>
+      <p class="hero-subtitle">
+        Spoil yourself or someone special with our gorgeous Glitter Pop Beauty Bags — pretty, fun, and perfect for girls who love all things glam! 💅
+      </p>
+      <div class="cta-group">
+        <a href="#customize" class="btn btn-primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Customize Your Bag</a>
+        <a href="#products" class="btn btn-secondary">Browse Collection</a>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <div class="hero-image-container">
+        <!-- AI generated beautiful photo -->
+        <img src="assets/images/pink_beauty_bag.png" alt="Glitter Pop Pink Beauty Bag with Cosmetics" class="hero-img">
+      </div>
+      <div class="sparkle-overlay">✨</div>
+    </div>
+  </section>
+
+  <!-- Highlights Section -->
+  <section class="highlights">
+    <div class="highlights-grid">
+      <div class="highlight-card glass-panel">
+        <div class="highlight-icon-wrapper">
+          <i class="fa-solid fa-ribbon" style="color: var(--primary-pink-dark);"></i>
+        </div>
+        <h3>Custom Options</h3>
+        <p>Choose your favorite pastel color and personalize it with glittery letters & icons to make it uniquely yours.</p>
+      </div>
+      <div class="highlight-card glass-panel">
+        <div class="highlight-icon-wrapper">
+          <i class="fa-solid fa-gift" style="color: var(--primary-pink-dark);"></i>
+        </div>
+        <h3>Perfect Gift Idea</h3>
+        <p>Ideal for birthdays, special treats, pamper parties, or spoiling a best friend who loves sparkly things.</p>
+      </div>
+      <div class="highlight-card glass-panel">
+        <div class="highlight-icon-wrapper">
+          <i class="fa-solid fa-heart" style="color: var(--primary-pink-dark);"></i>
+        </div>
+        <h3>Glamorous Details</h3>
+        <p>Made with high-quality nylon and glittery materials, finished with chunky gold zippers for a luxury feel.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Customizer Section -->
+  <section class="customizer-section glass-panel" id="customize">
+    <div class="section-header">
+      <span class="badge">Interactive Studio</span>
+      <h2>Design Your Own <span class="glitter-text">Beauty Bag</span></h2>
+      <p>Spell your name or pick glam icons. Preview your bag in real-time, then send your custom design directly to our WhatsApp to order!</p>
+    </div>
+    
+    <div class="customizer-container">
+      <!-- Left side: Live Preview -->
+      <div class="mockup-display-box">
+        <div class="pouch-base pouch-color-pink" id="pouch-preview">
+          <!-- Metallic gold zipper on top -->
+          <div class="pouch-zipper"></div>
+          <div class="pouch-zipper-pull"></div>
+          <!-- Sparkle textures overlay -->
+          <div class="pouch-sparkles"></div>
+          <!-- Live Preview Patches -->
+          <div class="pouch-letters-container" id="pouch-letters">
+            <span class="chenille-patch">G</span>
+            <span class="chenille-patch">L</span>
+            <span class="chenille-patch">A</span>
+            <span class="chenille-patch">M</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Right side: Controls -->
+      <div class="customizer-controls">
+        <!-- 1. Color Picker -->
+        <div class="control-group">
+          <label>1. Choose Pouch Color</label>
+          <div class="color-picker">
+            <div class="color-option color-option-pink active" data-color="pink" title="Pink Sparkle"></div>
+            <div class="color-option color-option-lilac" data-color="lilac" title="Lilac Hologram"></div>
+            <div class="color-option color-option-mint" data-color="mint" title="Mint Nylon"></div>
+            <div class="color-option color-option-peach" data-color="peach" title="Peach Glitz"></div>
+          </div>
+        </div>
+        
+        <!-- 2. Spell Your Name -->
+        <div class="control-group">
+          <label for="pouch-text">2. Add Initials / Text (Max 6 letters)</label>
+          <div class="text-input-wrapper">
+            <input type="text" id="pouch-text" class="patch-text-input" placeholder="GLAM" maxlength="6" value="GLAM">
+          </div>
+        </div>
+
+        <!-- 3. Add Custom Icon Patches -->
+        <div class="control-group">
+          <label>3. Add Glam Patches</label>
+          <div class="icon-selectors">
+            <button class="icon-patch-btn" data-icon="❤️"><i class="fa-solid fa-heart"></i> Heart</button>
+            <button class="icon-patch-btn" data-icon="⭐"><i class="fa-solid fa-star"></i> Star</button>
+            <button class="icon-patch-btn" data-icon="💎"><i class="fa-solid fa-gem"></i> Gem</button>
+            <button class="icon-patch-btn" data-icon="💄"><i class="fa-solid fa-paint-brush"></i> Glam</button>
+          </div>
+        </div>
+        
+        <!-- Send To WhatsApp Button -->
+        <button class="btn btn-primary customizer-cta" id="whatsapp-order-btn">
+          <i class="fa-brands fa-whatsapp"></i> Send Design to WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Showcase (No Prices) -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <span class="badge">Collection Catalog</span>
+      <h2>Explore Our <span class="glitter-text">Glam Bags</span></h2>
+      <p>Discover our beautiful preset collections. Perfect as ready-made gifts, birthday bundles, or self-pamper treats.</p>
+    </div>
+    
+    <div class="products-grid">
+      <!-- Product 1 -->
+      <div class="product-card glass-panel">
+        <div class="product-img-container">
+          <img src="assets/images/pink_beauty_bag.png" alt="Classic Pink Sparkle Beauty Bag" class="product-img">
+        </div>
+        <div class="product-info">
+          <div class="product-tags">
+            <span class="tag">Best Seller</span>
+            <span class="tag">Glitter</span>
+          </div>
+          <h3>Classic Pink Sparkle Pouch</h3>
+          <p>Spoil yourself with our classic, glittery beauty pouch designed for organizing all your lipsticks, makeup brushes, and sparkles. Built with high-grade nylon zipper details.</p>
+          <a href="https://wa.me/27723169685?text=Hi%20Glitter%20Pop%20by%20Z!%20I'd%20like%20to%20order%20the%20Classic%20Pink%20Sparkle%20Pouch." target="_blank" class="btn btn-primary product-cta">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+      
+      <!-- Product 2 -->
+      <div class="product-card glass-panel">
+        <div class="product-img-container">
+          <img src="assets/images/lilac_glam_pouch.png" alt="Lilac Holographic Pouch" class="product-img">
+        </div>
+        <div class="product-info">
+          <div class="product-tags">
+            <span class="tag">New Arrival</span>
+            <span class="tag">Holographic</span>
+          </div>
+          <h3>Lilac Hologram Glam Organizer</h3>
+          <p>Featuring a gorgeous iridescent lilac hue that shifts in the light, this cosmetic bag is perfect for girls who love cosmic shine and dreamy pastel color schemes.</p>
+          <a href="https://wa.me/27723169685?text=Hi%20Glitter%20Pop%20by%20Z!%20I'd%20like%20to%20order%20the%20Lilac%20Hologram%20Glam%20Organizer." target="_blank" class="btn btn-primary product-cta">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+      
+      <!-- Product 3 -->
+      <div class="product-card glass-panel">
+        <div class="product-img-container">
+          <img src="assets/images/pamper_gift_set.png" alt="Glitter Pouch Pamper Gift Box" class="product-img">
+        </div>
+        <div class="product-info">
+          <div class="product-tags">
+            <span class="tag">Gift Set</span>
+            <span class="tag">Pamper Treats</span>
+          </div>
+          <h3>Pamper Treat Gift Box</h3>
+          <p>The perfect birthday surprise or special pamper treat. Includes a premium glitter beauty bag loaded with fun accessories like a cozy satin sleep mask, bath bomb, and cosmetic treats.</p>
+          <a href="https://wa.me/27723169685?text=Hi%20Glitter%20Pop%20by%20Z!%20I'd%20like%20to%20order%20the%20Pamper%20Treat%20Gift%20Box." target="_blank" class="btn btn-primary product-cta">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+      
+      <!-- Product 4 -->
+      <div class="product-card glass-panel">
+        <div class="product-img-container">
+          <img src="assets/images/custom_nylon_pouches.png" alt="Customizable Nylon Pouches" class="product-img">
+        </div>
+        <div class="product-info">
+          <div class="product-tags">
+            <span class="tag">Personalized</span>
+            <span class="tag">Chenille Patches</span>
+          </div>
+          <h3>Custom Nylon Pouch Set</h3>
+          <p>Choose from bubblegum pink, lilac, or mint green nylon bags and personalize them with beautiful, fuzzy chenille patches. Perfect for bridesmaid gifts or birthday squads!</p>
+          <a href="https://wa.me/27723169685?text=Hi%20Glitter%20Pop%20by%20Z!%20I'd%20like%20to%20enquire%20about%20the%20Custom%20Nylon%20Pouch%20Set." target="_blank" class="btn btn-primary product-cta">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="how-it-works glass-panel" id="how-to-order">
+    <div class="section-header">
+      <span class="badge">Easy Process</span>
+      <h2>How To Order</h2>
+      <p>Getting your hands on your custom Glitter Pop beauty bags is super easy and direct!</p>
+    </div>
+    
+    <div class="timeline">
+      <div class="timeline-step">
+        <div class="step-number">1</div>
+        <h3>Select/Design</h3>
+        <p>Pick a pre-made bag style or design your custom initial bag above.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-number">2</div>
+        <h3>WhatsApp Chat</h3>
+        <p>Click "Order via WhatsApp" to instantly share your selection with us.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-number">3</div>
+        <h3>Finalize Details</h3>
+        <p>We'll confirm availability, patch alignments, and delivery info.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-number">4</div>
+        <h3>Sparkle Delivered</h3>
+        <p>Your custom-made glam bag will be shipped directly to your door!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span>GLITTER POP BY Z</span>
+        </a>
+        <p class="tagline">Where beauty meets sparkle!</p>
+        <p>High-quality beauty bags, cosmetic travel cases, and pamper hampers customized with love for all things glam.</p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#customize">Customizer</a></li>
+          <li><a href="#products">Our Collection</a></li>
+          <li><a href="#how-to-order">How It Works</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h4>WhatsApp Orders</h4>
+        <div class="contact-item">
+          <i class="fa-brands fa-whatsapp" style="font-size: 1.5rem; color: #25d366;"></i>
+          <a href="https://wa.me/27723169685" target="_blank"><strong>072 316 9685</strong></a>
+        </div>
+        <p style="color: #bfa6db; font-size: 0.9rem;">Chat with us directly to customize your order. Available for shipping nationwide.</p>
+      </div>
+    </div>
+    
+    <div class="copyright">
+      <p>&copy; 2026 Glitter Pop by Z. All Rights Reserved. Where Beauty Meets Sparkle!</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
