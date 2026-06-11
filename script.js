@@ -9,6 +9,33 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // --- Mobile Hamburger Menu ---
+  const menuToggle = document.getElementById('menu-toggle');
+  const navMenu = document.getElementById('nav-menu');
+  const navLinks = navMenu.querySelectorAll('a');
+
+  menuToggle.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+    const isOpened = navMenu.classList.contains('active');
+    
+    // Toggle menu icon between bars (hamburger) and xmark (close)
+    const icon = menuToggle.querySelector('i');
+    if (isOpened) {
+      icon.className = 'fa-solid fa-xmark';
+    } else {
+      icon.className = 'fa-solid fa-bars';
+    }
+  });
+
+  // Auto-close menu when clicking a link
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      navMenu.classList.remove('active');
+      const icon = menuToggle.querySelector('i');
+      icon.className = 'fa-solid fa-bars';
+    });
+  });
+
   // --- Background Sparkle Spawner ---
   const sparkleContainer = document.getElementById('sparkle-container');
   const maxSparkles = 25;

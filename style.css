@@ -157,6 +157,21 @@ header.scrolled {
   align-items: center;
 }
 
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-main);
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.menu-toggle:hover {
+  color: var(--primary-pink-dark);
+  transform: scale(1.1);
+}
+
 .logo {
   font-size: 1.8rem;
   font-weight: 800;
@@ -963,6 +978,7 @@ footer {
     grid-template-columns: 1fr;
     gap: 3rem;
     text-align: center;
+    padding: 3rem 1.5rem;
   }
   
   .badge {
@@ -995,16 +1011,68 @@ footer {
 
 @media (max-width: 768px) {
   header {
-    padding: 1rem;
+    padding: 1rem 1.5rem;
   }
   
   .nav-container {
-    flex-direction: column;
-    gap: 1rem;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+  }
+  
+  .menu-toggle {
+    display: block;
+    z-index: 101;
+  }
+  
+  nav {
+    position: absolute;
+    top: 100%;
+    left: 1rem;
+    right: 1rem;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 15px 35px rgba(185, 131, 255, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: var(--transition-smooth);
+    z-index: 99;
+  }
+  
+  nav.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
   }
   
   nav ul {
+    flex-direction: column;
+    width: 100%;
     gap: 1.2rem;
+    text-align: center;
+  }
+  
+  nav ul li {
+    width: 100%;
+  }
+  
+  nav ul li a {
+    display: block;
+    padding: 0.8rem;
+    font-size: 1.1rem;
+  }
+  
+  .nav-cta {
+    display: inline-block;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
   }
   
   .hero h1 {
@@ -1017,6 +1085,11 @@ footer {
   
   .products-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .product-info {
+    padding: 1.5rem;
   }
   
   .footer-container {
@@ -1026,8 +1099,40 @@ footer {
 }
 
 @media (max-width: 480px) {
+  .hero {
+    padding: 2.5rem 1rem;
+  }
+
   .hero h1 {
     font-size: 2.3rem;
+  }
+  
+  .cta-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.8rem;
+  }
+  
+  .cta-group .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .customizer-section {
+    padding: 2.5rem 1rem;
+  }
+  
+  .customizer-controls {
+    padding: 1rem 0 0;
+  }
+  
+  .color-picker {
+    justify-content: center;
+  }
+  
+  .icon-selectors {
+    flex-wrap: wrap;
+    justify-content: center;
   }
   
   .timeline {
@@ -1035,8 +1140,24 @@ footer {
   }
   
   .chenille-patch {
-    font-size: 2.5rem;
-    min-width: 45px;
-    height: 65px;
+    font-size: 2.3rem;
+    min-width: 42px;
+    height: 60px;
+    padding: 0.1rem 0.5rem;
+    border-width: 3px;
+  }
+}
+
+@media (max-width: 400px) {
+  .chenille-patch {
+    font-size: 1.8rem;
+    min-width: 34px;
+    height: 48px;
+    padding: 0.1rem 0.3rem;
+    border-width: 2px;
+  }
+  
+  .pouch-base {
+    width: 90%;
   }
 }
